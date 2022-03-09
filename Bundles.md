@@ -1,6 +1,6 @@
 # org.palladiosimulator.pcm.uncertainty.variation.UncertaintyVariationModel
 This Bundle contains 
-* Meta-Model
+* [Meta-Model](Uncertainty-Variation-Model.md)
 * Extension Point: statehandler_implementation
 * StateHandler
 * StateHandlerFactory
