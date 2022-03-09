@@ -1,4 +1,4 @@
-The Eclipse version used by the project is [Eclipse Modelling Tools 2021-12](https://www.eclipse.org/downloads/packages/release/2021-12/r/eclipse-modeling-tools)
+The Eclipse version used by the project is [Eclipse Modelling Tools 2021-12](https://www.eclipse.org/downloads/packages/release/2021-12/r/eclipse-modeling-tools).
 
 # Requirments
 The features Uncertainty Variation Creation and Uncertainty Variation PCM Creation require the following Packages:
