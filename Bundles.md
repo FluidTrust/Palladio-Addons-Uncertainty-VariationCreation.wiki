@@ -1,6 +1,6 @@
 # org.palladiosimulator.pcm.uncertainty.variation.UncertaintyVariationModel
 This Bundle contains 
-* [Meta Model](https://github.com/FluidTrust/Palladio-Addons-Uncertainty-VariationCreation/wiki/Uncertainty-Variation-Model.md)
+* Meta Model
 * Extension Point: statehandler_implementation
 * StateHandler
 * StateHandlerFactory
