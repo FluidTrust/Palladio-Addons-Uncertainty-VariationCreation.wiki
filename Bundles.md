@@ -13,6 +13,10 @@ This Bundle contains
     * VariationPointItemProvider
 # org.palladiosimulator.pcm.uncertainty.variation.UncertaintyVariationModel.editor
 # org.palladiosimulator.pcm.uncertainty.variation.UncertaintyVariationModel.gen.pcm
+* org.palladiosimulator.pcm.uncertainty.variation.UncertaintyVariationModel.gen.pcm.AllocationStateHandler: varies the ResourceContainer of a given AllocationContext
+* org.palladiosimulator.pcm.uncertainty.variation.UncertaintyVariationModel.gen.pcm.statespace.statehandler.pcm.AssemblyStateHandler: varies the RepositoryComponent of given AssemblyContexts. This state handler corrects additionally the AssemblyConnectors that go to and go from one of the AssemblyContexts to change.
+* org.palladiosimulator.pcm.uncertainty.variation.UncertaintyVariationModel.gen.pcm.statespace.statehandler.pcm.BranchStateHandler: varies the taken branch of given Branch's or BranchActions.
 # org.palladiosimulator.pcm.uncertainty.variation.UncertaintyVariationModel.gen.pcm.dataflow
+* org.palladiosimulator.pcm.uncertainty.variation.UncertaintyVariationModel.gen.pcm.statespace.statehandler.pcm.CharacteristicsStateHandler: varies the Literals of given EnumCharacteristics.
 # org.palladiosimulator.pcm.uncertainty.variation.UncertaintyVariationModel.gen.pcm.ui
 # org.palladiosimulator.pcm.uncertainty.variation.UncertaintyVariationModel.gen.pcm.workflow
